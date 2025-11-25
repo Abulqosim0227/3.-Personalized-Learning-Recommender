@@ -1,0 +1,201 @@
+course_id,title,category,level,duration_hours,rating,n_ratings,price,language,has_certificate,instructor
+C0000,Course 0: Languages Fundamentals,Design,Beginner,19,4.5,5744,19.99,English,True,Instructor_88
+C0001,Course 1: Marketing Fundamentals,Design,Advanced,26,3.1,6959,19.99,English,True,Instructor_76
+C0002,Course 2: Photography Fundamentals,Mathematics,Beginner,93,3.6,9284,19.99,English,False,Instructor_15
+C0003,Course 3: Business Fundamentals,Languages,Beginner,7,4.7,8848,199.99,English,True,Instructor_89
+C0004,Course 4: Data Science Fundamentals,Photography,Beginner,94,3.2,9565,99.99,English,True,Instructor_8
+C0005,Course 5: Business Fundamentals,Programming,Intermediate,8,3.6,3853,199.99,German,False,Instructor_34
+C0006,Course 6: Photography Fundamentals,Design,Intermediate,99,4.8,7639,99.99,English,True,Instructor_80
+C0007,Course 7: Data Science Fundamentals,Marketing,Intermediate,93,3.6,8581,199.99,English,False,Instructor_65
+C0008,Course 8: Music Fundamentals,Languages,Beginner,92,3.8,2705,49.99,English,False,Instructor_35
+C0009,Course 9: Programming Fundamentals,Marketing,Intermediate,45,4.8,8402,99.99,English,True,Instructor_23
+C0010,Course 10: Health Fundamentals,Marketing,Advanced,48,4.3,8164,49.99,English,True,Instructor_78
+C0011,Course 11: Business Fundamentals,Programming,Beginner,94,3.5,9072,49.99,English,True,Instructor_42
+C0012,Course 12: Business Fundamentals,Languages,Beginner,56,4.1,6029,199.99,English,True,Instructor_43
+C0013,Course 13: Design Fundamentals,Languages,Advanced,90,4.8,9799,0.0,English,True,Instructor_44
+C0014,Course 14: Design Fundamentals,Photography,Advanced,96,3.7,7402,0.0,English,True,Instructor_77
+C0015,Course 15: Music Fundamentals,Business,Advanced,74,4.0,4423,199.99,English,True,Instructor_24
+C0016,Course 16: Mathematics Fundamentals,Health,Beginner,56,3.7,6595,99.99,English,True,Instructor_3
+C0017,Course 17: Programming Fundamentals,Marketing,Beginner,60,3.1,4747,99.99,English,True,Instructor_97
+C0018,Course 18: Programming Fundamentals,Business,Intermediate,6,4.1,5801,99.99,English,True,Instructor_17
+C0019,Course 19: Mathematics Fundamentals,Health,Beginner,74,3.8,6297,0.0,English,True,Instructor_80
+C0020,Course 20: Business Fundamentals,Design,Advanced,40,3.0,1996,49.99,English,True,Instructor_33
+C0021,Course 21: Health Fundamentals,Languages,Intermediate,5,4.4,8130,0.0,English,True,Instructor_42
+C0022,Course 22: Business Fundamentals,Languages,Intermediate,64,3.5,5433,99.99,English,False,Instructor_9
+C0023,Course 23: Music Fundamentals,Business,Advanced,52,4.7,4509,0.0,English,True,Instructor_72
+C0024,Course 24: Design Fundamentals,Mathematics,Intermediate,93,4.3,2971,19.99,English,True,Instructor_61
+C0025,Course 25: Music Fundamentals,Design,Beginner,72,3.5,9502,99.99,English,False,Instructor_67
+C0026,Course 26: Programming Fundamentals,Programming,Advanced,90,3.5,6903,199.99,English,False,Instructor_27
+C0027,Course 27: Data Science Fundamentals,Marketing,Intermediate,32,4.3,5610,199.99,English,True,Instructor_4
+C0028,Course 28: Business Fundamentals,Programming,Beginner,48,4.9,1079,199.99,French,False,Instructor_37
+C0029,Course 29: Health Fundamentals,Programming,Intermediate,57,4.1,709,0.0,English,True,Instructor_32
+C0030,Course 30: Languages Fundamentals,Programming,Advanced,22,4.1,5864,19.99,French,True,Instructor_32
+C0031,Course 31: Mathematics Fundamentals,Languages,Intermediate,31,3.6,794,0.0,English,False,Instructor_39
+C0032,Course 32: Photography Fundamentals,Languages,Intermediate,54,4.7,8726,99.99,English,True,Instructor_45
+C0033,Course 33: Design Fundamentals,Programming,Intermediate,20,3.1,6012,99.99,English,True,Instructor_63
+C0034,Course 34: Mathematics Fundamentals,Business,Beginner,62,4.1,1158,19.99,French,True,Instructor_42
+C0035,Course 35: Mathematics Fundamentals,Mathematics,Advanced,64,3.7,3134,99.99,English,True,Instructor_68
+C0036,Course 36: Mathematics Fundamentals,Design,Intermediate,51,4.4,7089,99.99,English,False,Instructor_30
+C0037,Course 37: Business Fundamentals,Programming,Advanced,23,3.9,9571,199.99,English,True,Instructor_9
+C0038,Course 38: Marketing Fundamentals,Programming,Intermediate,5,3.9,7815,0.0,English,True,Instructor_16
+C0039,Course 39: Languages Fundamentals,Marketing,Intermediate,97,3.8,3157,19.99,English,False,Instructor_57
+C0040,Course 40: Marketing Fundamentals,Programming,Intermediate,66,4.4,6627,199.99,English,True,Instructor_94
+C0041,Course 41: Marketing Fundamentals,Languages,Intermediate,14,4.9,2859,99.99,English,True,Instructor_58
+C0042,Course 42: Programming Fundamentals,Health,Beginner,8,4.2,8537,19.99,English,True,Instructor_91
+C0043,Course 43: Design Fundamentals,Health,Intermediate,39,4.3,4010,199.99,English,False,Instructor_67
+C0044,Course 44: Programming Fundamentals,Programming,Intermediate,47,3.4,4117,19.99,English,True,Instructor_87
+C0045,Course 45: Programming Fundamentals,Photography,Beginner,30,4.4,427,49.99,English,True,Instructor_75
+C0046,Course 46: Health Fundamentals,Design,Beginner,25,4.9,8877,19.99,English,True,Instructor_99
+C0047,Course 47: Programming Fundamentals,Business,Intermediate,28,4.7,3450,199.99,Spanish,True,Instructor_30
+C0048,Course 48: Programming Fundamentals,Programming,Intermediate,88,4.7,1375,199.99,French,True,Instructor_12
+C0049,Course 49: Music Fundamentals,Business,Beginner,75,4.9,2792,99.99,English,True,Instructor_69
+C0050,Course 50: Business Fundamentals,Music,Advanced,89,4.5,1177,0.0,English,False,Instructor_58
+C0051,Course 51: Languages Fundamentals,Photography,Beginner,39,4.8,4340,49.99,English,True,Instructor_74
+C0052,Course 52: Photography Fundamentals,Programming,Beginner,11,3.9,1201,19.99,English,False,Instructor_66
+C0053,Course 53: Marketing Fundamentals,Marketing,Intermediate,87,4.2,9590,0.0,French,True,Instructor_71
+C0054,Course 54: Music Fundamentals,Design,Intermediate,35,4.0,2933,49.99,English,True,Instructor_67
+C0055,Course 55: Data Science Fundamentals,Photography,Beginner,43,4.5,514,99.99,English,False,Instructor_38
+C0056,Course 56: Marketing Fundamentals,Mathematics,Intermediate,48,5.0,6326,199.99,English,True,Instructor_85
+C0057,Course 57: Marketing Fundamentals,Design,Advanced,23,4.9,6200,0.0,English,True,Instructor_1
+C0058,Course 58: Marketing Fundamentals,Mathematics,Intermediate,7,4.8,8130,49.99,English,False,Instructor_72
+C0059,Course 59: Mathematics Fundamentals,Health,Beginner,12,3.3,6829,19.99,English,True,Instructor_28
+C0060,Course 60: Marketing Fundamentals,Music,Advanced,67,4.1,6142,99.99,English,True,Instructor_13
+C0061,Course 61: Business Fundamentals,Mathematics,Intermediate,73,4.2,19,19.99,English,True,Instructor_33
+C0062,Course 62: Mathematics Fundamentals,Programming,Intermediate,53,3.8,7459,0.0,German,False,Instructor_77
+C0063,Course 63: Programming Fundamentals,Data Science,Beginner,5,3.0,2010,199.99,German,False,Instructor_53
+C0064,Course 64: Languages Fundamentals,Marketing,Beginner,41,4.5,4188,0.0,English,True,Instructor_1
+C0065,Course 65: Business Fundamentals,Design,Intermediate,69,4.3,3429,19.99,English,True,Instructor_3
+C0066,Course 66: Data Science Fundamentals,Programming,Intermediate,9,3.2,4868,0.0,English,True,Instructor_23
+C0067,Course 67: Marketing Fundamentals,Marketing,Intermediate,70,4.6,6891,19.99,English,True,Instructor_91
+C0068,Course 68: Business Fundamentals,Data Science,Beginner,42,3.9,9560,99.99,English,True,Instructor_81
+C0069,Course 69: Marketing Fundamentals,Design,Intermediate,60,4.7,2842,99.99,English,True,Instructor_6
+C0070,Course 70: Marketing Fundamentals,Data Science,Beginner,47,3.5,1916,0.0,English,True,Instructor_75
+C0071,Course 71: Mathematics Fundamentals,Health,Beginner,71,4.7,676,199.99,German,True,Instructor_51
+C0072,Course 72: Business Fundamentals,Marketing,Beginner,86,3.6,3910,199.99,English,True,Instructor_12
+C0073,Course 73: Photography Fundamentals,Data Science,Beginner,82,3.7,7250,19.99,Spanish,True,Instructor_56
+C0074,Course 74: Programming Fundamentals,Photography,Beginner,12,4.5,1286,99.99,English,True,Instructor_86
+C0075,Course 75: Photography Fundamentals,Languages,Intermediate,92,4.4,6819,49.99,English,False,Instructor_23
+C0076,Course 76: Data Science Fundamentals,Photography,Intermediate,19,3.2,5760,199.99,English,True,Instructor_17
+C0077,Course 77: Languages Fundamentals,Mathematics,Intermediate,48,3.5,3606,99.99,English,True,Instructor_18
+C0078,Course 78: Design Fundamentals,Mathematics,Intermediate,12,4.2,6901,49.99,English,True,Instructor_52
+C0079,Course 79: Photography Fundamentals,Data Science,Advanced,60,4.0,3822,0.0,English,True,Instructor_70
+C0080,Course 80: Mathematics Fundamentals,Languages,Intermediate,79,3.2,3745,0.0,English,True,Instructor_40
+C0081,Course 81: Marketing Fundamentals,Design,Advanced,10,3.8,8205,0.0,English,False,Instructor_62
+C0082,Course 82: Music Fundamentals,Data Science,Advanced,79,4.1,6326,99.99,English,False,Instructor_68
+C0083,Course 83: Business Fundamentals,Design,Beginner,24,3.5,2058,19.99,Spanish,True,Instructor_11
+C0084,Course 84: Design Fundamentals,Business,Beginner,10,3.7,19,199.99,English,False,Instructor_13
+C0085,Course 85: Health Fundamentals,Data Science,Beginner,67,4.4,2842,0.0,English,True,Instructor_35
+C0086,Course 86: Programming Fundamentals,Marketing,Intermediate,64,4.9,1918,49.99,French,True,Instructor_35
+C0087,Course 87: Programming Fundamentals,Health,Intermediate,64,4.7,8017,49.99,Spanish,True,Instructor_30
+C0088,Course 88: Business Fundamentals,Marketing,Beginner,9,3.5,87,19.99,French,True,Instructor_42
+C0089,Course 89: Music Fundamentals,Data Science,Advanced,18,4.8,7814,0.0,Spanish,True,Instructor_25
+C0090,Course 90: Programming Fundamentals,Programming,Advanced,70,4.1,3697,49.99,English,True,Instructor_67
+C0091,Course 91: Languages Fundamentals,Business,Intermediate,68,3.3,5752,199.99,English,False,Instructor_27
+C0092,Course 92: Design Fundamentals,Mathematics,Beginner,31,4.5,5383,99.99,English,False,Instructor_74
+C0093,Course 93: Programming Fundamentals,Mathematics,Intermediate,17,3.2,6381,199.99,English,True,Instructor_29
+C0094,Course 94: Health Fundamentals,Marketing,Beginner,51,3.8,3766,19.99,English,True,Instructor_36
+C0095,Course 95: Design Fundamentals,Photography,Advanced,31,3.7,6176,19.99,French,True,Instructor_13
+C0096,Course 96: Health Fundamentals,Data Science,Beginner,64,4.2,7157,99.99,French,False,Instructor_37
+C0097,Course 97: Health Fundamentals,Photography,Beginner,96,3.7,6034,49.99,Spanish,False,Instructor_86
+C0098,Course 98: Languages Fundamentals,Programming,Intermediate,25,3.3,9407,0.0,English,True,Instructor_40
+C0099,Course 99: Marketing Fundamentals,Music,Beginner,13,3.4,6466,199.99,English,True,Instructor_25
+C0100,Course 100: Photography Fundamentals,Mathematics,Intermediate,11,3.7,8619,49.99,English,True,Instructor_51
+C0101,Course 101: Mathematics Fundamentals,Health,Beginner,75,3.3,3582,0.0,English,True,Instructor_22
+C0102,Course 102: Photography Fundamentals,Data Science,Beginner,53,3.4,3442,0.0,English,False,Instructor_63
+C0103,Course 103: Health Fundamentals,Programming,Advanced,5,3.6,9191,49.99,English,False,Instructor_32
+C0104,Course 104: Programming Fundamentals,Health,Advanced,22,3.6,5500,19.99,English,True,Instructor_94
+C0105,Course 105: Mathematics Fundamentals,Business,Advanced,8,3.4,8048,49.99,English,True,Instructor_34
+C0106,Course 106: Programming Fundamentals,Languages,Advanced,96,4.7,3472,199.99,English,True,Instructor_67
+C0107,Course 107: Health Fundamentals,Languages,Advanced,76,3.2,3320,199.99,English,True,Instructor_8
+C0108,Course 108: Data Science Fundamentals,Business,Intermediate,36,4.7,2548,99.99,French,True,Instructor_14
+C0109,Course 109: Languages Fundamentals,Data Science,Advanced,78,3.2,2208,199.99,English,True,Instructor_36
+C0110,Course 110: Data Science Fundamentals,Data Science,Beginner,51,4.2,3604,19.99,Spanish,True,Instructor_12
+C0111,Course 111: Design Fundamentals,Marketing,Beginner,42,4.5,7093,49.99,French,False,Instructor_24
+C0112,Course 112: Programming Fundamentals,Photography,Intermediate,63,4.8,4233,0.0,English,True,Instructor_9
+C0113,Course 113: Health Fundamentals,Data Science,Beginner,29,3.5,5887,49.99,English,True,Instructor_29
+C0114,Course 114: Data Science Fundamentals,Languages,Beginner,79,4.6,5485,0.0,English,True,Instructor_25
+C0115,Course 115: Mathematics Fundamentals,Photography,Advanced,90,3.3,8002,49.99,English,True,Instructor_53
+C0116,Course 116: Languages Fundamentals,Photography,Beginner,21,3.8,7653,19.99,English,True,Instructor_54
+C0117,Course 117: Programming Fundamentals,Business,Beginner,40,4.5,4134,199.99,Spanish,True,Instructor_36
+C0118,Course 118: Programming Fundamentals,Languages,Advanced,58,4.0,6776,199.99,English,True,Instructor_20
+C0119,Course 119: Business Fundamentals,Business,Advanced,85,4.0,6132,19.99,English,True,Instructor_73
+C0120,Course 120: Music Fundamentals,Health,Beginner,5,4.0,9140,19.99,English,True,Instructor_44
+C0121,Course 121: Business Fundamentals,Mathematics,Intermediate,16,3.7,4100,0.0,English,False,Instructor_55
+C0122,Course 122: Programming Fundamentals,Health,Advanced,12,4.3,1760,199.99,English,False,Instructor_25
+C0123,Course 123: Data Science Fundamentals,Music,Advanced,63,5.0,8054,19.99,English,False,Instructor_71
+C0124,Course 124: Programming Fundamentals,Languages,Intermediate,89,3.9,400,199.99,Spanish,True,Instructor_72
+C0125,Course 125: Data Science Fundamentals,Languages,Beginner,86,4.5,2429,49.99,English,False,Instructor_17
+C0126,Course 126: Health Fundamentals,Business,Beginner,7,4.4,2993,19.99,Spanish,True,Instructor_15
+C0127,Course 127: Health Fundamentals,Programming,Beginner,90,3.6,8694,19.99,French,True,Instructor_99
+C0128,Course 128: Photography Fundamentals,Data Science,Intermediate,17,4.1,3820,49.99,German,True,Instructor_62
+C0129,Course 129: Programming Fundamentals,Marketing,Beginner,20,4.7,9464,0.0,Spanish,True,Instructor_84
+C0130,Course 130: Marketing Fundamentals,Programming,Intermediate,53,3.2,1175,19.99,English,True,Instructor_25
+C0131,Course 131: Programming Fundamentals,Marketing,Intermediate,83,3.9,8066,99.99,English,False,Instructor_61
+C0132,Course 132: Marketing Fundamentals,Mathematics,Advanced,60,4.8,8212,199.99,German,False,Instructor_4
+C0133,Course 133: Health Fundamentals,Design,Beginner,67,3.5,3574,19.99,English,True,Instructor_41
+C0134,Course 134: Programming Fundamentals,Photography,Advanced,10,4.6,8255,0.0,English,True,Instructor_61
+C0135,Course 135: Photography Fundamentals,Business,Intermediate,86,4.4,8204,49.99,English,True,Instructor_89
+C0136,Course 136: Music Fundamentals,Design,Intermediate,15,4.8,7500,49.99,English,False,Instructor_25
+C0137,Course 137: Data Science Fundamentals,Photography,Beginner,83,4.3,9620,49.99,English,True,Instructor_38
+C0138,Course 138: Health Fundamentals,Marketing,Intermediate,22,3.2,9913,199.99,French,False,Instructor_40
+C0139,Course 139: Business Fundamentals,Photography,Advanced,60,4.3,6193,49.99,French,False,Instructor_88
+C0140,Course 140: Business Fundamentals,Health,Beginner,63,4.7,1714,199.99,Spanish,True,Instructor_42
+C0141,Course 141: Design Fundamentals,Mathematics,Advanced,9,4.8,9027,0.0,English,False,Instructor_10
+C0142,Course 142: Marketing Fundamentals,Languages,Advanced,86,4.6,8790,199.99,English,True,Instructor_13
+C0143,Course 143: Programming Fundamentals,Music,Beginner,99,3.8,4553,199.99,Spanish,True,Instructor_30
+C0144,Course 144: Languages Fundamentals,Photography,Beginner,67,3.8,2392,199.99,English,False,Instructor_96
+C0145,Course 145: Design Fundamentals,Data Science,Advanced,68,4.4,9119,0.0,English,True,Instructor_90
+C0146,Course 146: Health Fundamentals,Data Science,Intermediate,18,4.9,8486,99.99,Spanish,True,Instructor_76
+C0147,Course 147: Languages Fundamentals,Programming,Intermediate,83,4.6,9655,19.99,German,True,Instructor_13
+C0148,Course 148: Music Fundamentals,Languages,Advanced,33,4.4,7037,19.99,Spanish,True,Instructor_75
+C0149,Course 149: Business Fundamentals,Programming,Intermediate,60,3.9,4126,199.99,English,True,Instructor_57
+C0150,Course 150: Marketing Fundamentals,Business,Advanced,5,3.6,943,19.99,English,True,Instructor_25
+C0151,Course 151: Health Fundamentals,Data Science,Advanced,84,4.1,5189,0.0,French,False,Instructor_79
+C0152,Course 152: Data Science Fundamentals,Design,Advanced,7,4.6,6069,199.99,French,False,Instructor_20
+C0153,Course 153: Music Fundamentals,Languages,Beginner,88,3.9,5807,0.0,English,True,Instructor_2
+C0154,Course 154: Health Fundamentals,Health,Advanced,68,3.9,4177,199.99,English,True,Instructor_95
+C0155,Course 155: Mathematics Fundamentals,Music,Beginner,45,3.1,223,49.99,English,True,Instructor_46
+C0156,Course 156: Mathematics Fundamentals,Mathematics,Beginner,78,4.6,8042,19.99,English,False,Instructor_30
+C0157,Course 157: Programming Fundamentals,Design,Intermediate,26,3.6,7024,19.99,English,False,Instructor_98
+C0158,Course 158: Photography Fundamentals,Languages,Beginner,79,3.2,644,0.0,French,True,Instructor_32
+C0159,Course 159: Music Fundamentals,Data Science,Intermediate,96,4.6,8452,49.99,French,True,Instructor_58
+C0160,Course 160: Mathematics Fundamentals,Photography,Advanced,7,3.1,7877,19.99,English,False,Instructor_12
+C0161,Course 161: Languages Fundamentals,Music,Beginner,23,5.0,3437,199.99,English,False,Instructor_55
+C0162,Course 162: Business Fundamentals,Data Science,Intermediate,22,4.3,4654,0.0,English,True,Instructor_35
+C0163,Course 163: Mathematics Fundamentals,Programming,Advanced,80,3.3,168,19.99,Spanish,True,Instructor_4
+C0164,Course 164: Design Fundamentals,Health,Intermediate,53,4.0,6573,19.99,Spanish,True,Instructor_66
+C0165,Course 165: Data Science Fundamentals,Design,Intermediate,43,3.6,1404,19.99,French,True,Instructor_18
+C0166,Course 166: Health Fundamentals,Marketing,Advanced,30,4.4,6905,19.99,English,False,Instructor_37
+C0167,Course 167: Marketing Fundamentals,Mathematics,Beginner,45,3.5,1656,0.0,English,True,Instructor_17
+C0168,Course 168: Music Fundamentals,Music,Intermediate,39,4.3,5553,99.99,English,False,Instructor_47
+C0169,Course 169: Photography Fundamentals,Business,Intermediate,18,3.7,5734,19.99,English,True,Instructor_5
+C0170,Course 170: Design Fundamentals,Health,Advanced,80,4.4,585,99.99,English,True,Instructor_47
+C0171,Course 171: Marketing Fundamentals,Marketing,Beginner,48,3.9,1400,99.99,English,True,Instructor_78
+C0172,Course 172: Data Science Fundamentals,Music,Advanced,41,4.9,6272,49.99,English,False,Instructor_69
+C0173,Course 173: Programming Fundamentals,Programming,Advanced,82,4.4,8477,199.99,English,True,Instructor_98
+C0174,Course 174: Music Fundamentals,Data Science,Beginner,61,4.2,7361,49.99,English,True,Instructor_84
+C0175,Course 175: Languages Fundamentals,Design,Intermediate,12,4.9,8330,199.99,English,False,Instructor_86
+C0176,Course 176: Data Science Fundamentals,Programming,Advanced,94,3.7,6267,19.99,English,False,Instructor_76
+C0177,Course 177: Health Fundamentals,Music,Intermediate,72,4.4,3134,199.99,English,True,Instructor_66
+C0178,Course 178: Data Science Fundamentals,Mathematics,Advanced,77,4.7,5218,199.99,Spanish,True,Instructor_75
+C0179,Course 179: Design Fundamentals,Data Science,Beginner,8,4.3,3563,19.99,French,True,Instructor_75
+C0180,Course 180: Programming Fundamentals,Health,Intermediate,58,4.3,2782,0.0,English,True,Instructor_21
+C0181,Course 181: Business Fundamentals,Music,Beginner,53,4.1,6069,19.99,English,True,Instructor_78
+C0182,Course 182: Photography Fundamentals,Data Science,Intermediate,13,3.8,6481,19.99,English,True,Instructor_26
+C0183,Course 183: Music Fundamentals,Marketing,Intermediate,52,4.2,8244,19.99,Spanish,True,Instructor_21
+C0184,Course 184: Languages Fundamentals,Languages,Advanced,19,3.5,8916,49.99,English,False,Instructor_86
+C0185,Course 185: Business Fundamentals,Data Science,Intermediate,72,3.5,3620,199.99,Spanish,True,Instructor_16
+C0186,Course 186: Photography Fundamentals,Design,Intermediate,22,3.8,6797,19.99,English,True,Instructor_95
+C0187,Course 187: Photography Fundamentals,Languages,Beginner,35,4.4,2369,0.0,English,True,Instructor_36
+C0188,Course 188: Design Fundamentals,Design,Intermediate,11,4.6,5301,199.99,English,False,Instructor_22
+C0189,Course 189: Mathematics Fundamentals,Marketing,Intermediate,96,3.5,4626,19.99,English,True,Instructor_42
+C0190,Course 190: Health Fundamentals,Health,Beginner,30,3.5,5709,19.99,Spanish,False,Instructor_39
+C0191,Course 191: Photography Fundamentals,Music,Intermediate,23,4.2,3050,19.99,English,True,Instructor_98
+C0192,Course 192: Programming Fundamentals,Languages,Beginner,85,3.4,2862,49.99,English,True,Instructor_10
+C0193,Course 193: Music Fundamentals,Music,Intermediate,29,5.0,4368,199.99,English,True,Instructor_39
+C0194,Course 194: Music Fundamentals,Programming,Advanced,28,3.3,5709,19.99,English,False,Instructor_36
+C0195,Course 195: Health Fundamentals,Marketing,Beginner,40,3.4,5482,49.99,English,True,Instructor_13
+C0196,Course 196: Programming Fundamentals,Data Science,Beginner,48,3.5,7407,19.99,English,True,Instructor_58
+C0197,Course 197: Business Fundamentals,Mathematics,Intermediate,6,5.0,2827,0.0,German,True,Instructor_8
+C0198,Course 198: Mathematics Fundamentals,Photography,Beginner,81,4.3,3384,0.0,English,True,Instructor_30
+C0199,Course 199: Music Fundamentals,Languages,Beginner,20,4.3,7133,49.99,French,True,Instructor_92
